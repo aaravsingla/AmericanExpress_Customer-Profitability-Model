@@ -1,0 +1,3 @@
+Q1_f5x6_global.xlsx: rows=500000 filled=500000 first500_distinct_scores=488 blank_sections=[]
+Q2_misscat_impute_r8.xlsx: rows=500000 filled=500000 first500_distinct_scores=488 blank_sections=[]
+Q3_subadditive_pnorm.xlsx: rows=500000 filled=500000 first500_distinct_scores=488 blank_sections=[]

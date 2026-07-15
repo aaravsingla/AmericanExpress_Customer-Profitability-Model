@@ -1,0 +1,19 @@
+GBM re-ranker: churn vs 0.919 top-100K = 389
+agreement with 0.919 top-100K = 99.6%
+collections accounts in NEW top = 54 (base had 53)
+NEW top mean spend = 112,855 vs base 112,821
+NEW top mean revolve = 7,302 vs base 7,305
+
+top-12 feature importances (permutation, AUC drop):
+  revolve_x_norisk     0.1201
+  spend                0.0552
+  catsum               0.0004
+  f1                   0.0000
+  f5                   0.0000
+  f11                  0.0000
+  benefit_per_spend    0.0000
+  f7                   0.0000
+  f6                   0.0000
+  f10                  0.0000
+  f12                  0.0000
+  f9                   0.0000
